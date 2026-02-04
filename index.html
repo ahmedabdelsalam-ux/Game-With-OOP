@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Home</title>
+  </head>
+  <body>
+    <div id="mainPage">
+      <!-- Loader -->
+      <div id="loading" class="loading-overlay">
+        <span class="loader"></span>
+      </div>
+
+      <!-- Header -->
+      <header>
+        <img
+          src="./images/imgi_1_wraper.png"
+          alt="header photo"
+          class="w-100"
+        />
+      </header>
+
+      <!-- Navbar -->
+      <nav
+        class="navbar position-sticky z-3 navbar-expand-lg top-5 w-75 my-nav mx-auto"
+      >
+        <div class="container my-1">
+          <h5 class="mb-0 text-uppercase">
+            <img
+              src="./images/imgi_2_logo-sm.png"
+              alt="photo logo"
+              class="logo"
+            />
+            Game Reviews
+          </h5>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link text-uppercase active" href="#">mmorpg</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-uppercase" href="#">shooter</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-uppercase" href="#">sailing</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-uppercase" href="#">permadeath</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-uppercase" href="#">superhero</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-uppercase" href="#">pixel</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+      <!-- Games Section -->
+      <section>
+        <div class="container my-5">
+          <div class="row g-4" id="gamesRow"></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Details Layer-->
+    <div id="detailsLayer"></div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script src="./javascript/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,112 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+.top-5 {
+  top: 5px;
+}
+
+.loading-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+.loader {
+  width: 48px;
+  height: 48px;
+  border: 5px solid #fff;
+  border-bottom-color: #ff3d00;
+  border-radius: 50%;
+  display: inline-block;
+  box-sizing: border-box;
+  animation: rotation 1s linear infinite;
+}
+
+@keyframes rotation {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+body {
+  font-family: cursive;
+  min-height: 100%;
+  min-width: 100%;
+  background-color: #272b30;
+  color: white;
+}
+header img {
+  max-height: 30vh;
+  object-fit: cover;
+}
+.my-nav {
+  background-color: rgb(58, 73, 123) !important;
+  margin-inline: auto;
+  margin-top: -30px;
+  border-radius: 20px;
+  box-shadow: 0 0 10px rgb(0 0 0 / 0.7);
+}
+.nav-link {
+  color: white;
+  transition: color 0.5s;
+  font-size: 0.77rem;
+  padding-left: 15px !important;
+}
+.nav-link.active,
+.nav-link:hover {
+  color: #09c !important;
+}
+.logo {
+  max-width: 40px;
+}
+.card {
+  filter: grayscale(0.7);
+  transition:
+    transform 0.5s,
+    filter 0.5s 0.1s;
+  cursor: pointer;
+}
+.card:hover {
+  filter: grayscale(0);
+  transform: scale(1.05);
+}
+.badge-color {
+  background-color: #32383e;
+}
+#detailsLayer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  padding: 60px 20px;
+  background: rgba(0, 0, 0, 0.92);
+  overflow-y: auto;
+  z-index: 9999;
+  display: none;
+}
+.my-btn {
+  position: absolute;
+  right: 100px;
+  top: 70px;
+}
+@media (max-width: 720px) {
+  .my-nav h5 {
+    font-size: 1rem;
+  }
+  .navbar-toggler {
+    font-size: 0.8rem;
+  }
+  .my-btn {
+    top: 65px;
+    right: 30px;
+  }
+}
